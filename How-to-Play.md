@@ -1,5 +1,7 @@
 # How to Play
 
+![Oak's Lab and Viridian Forest Hub](images/pair-1-start-hub.png)
+
 ## Starting a save
 
 Open **Pokémon** from the Home screen.
@@ -27,6 +29,8 @@ Reading only counts after you start a save.
 
 - Party holds 6 Pokémon; PC Box holds 240 (12 boxes of 20). Caught Pokémon sent to the PC arrive healed.
 - Open any Pokémon to view its stats and 4 moves, reorder Party, evolve, rename, teach unlocked TMs/HMs, or relearn earlier level-up moves.
+
+<img src="images/05-trainer-card.png" alt="Trainer Card" width="260">
 
 ## Controls
 

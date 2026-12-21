@@ -1,5 +1,7 @@
 # Gyms, Silph Co. & Elite Four
 
+<img src="images/04-battle-giovanni.png" alt="Silph Co. Giovanni Battle" width="260"> <img src="images/09-hall-of-fame.png" alt="Hall of Fame" width="260">
+
 ## Kanto Gym Leaders
 
 | # | Leader | Badge | Type | Team |

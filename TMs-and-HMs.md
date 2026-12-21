@@ -1,5 +1,7 @@
 # TMs & HMs
 
+<img src="images/06-tm-case.png" alt="TM Case" width="260">
+
 All 55 Pokémon Yellow TMs and HMs are reusable and unlock automatically in your **TM Case** as you earn Kanto Gym Badges. Teach compatibility matches Pokémon Yellow.
 
 ## Badge 1 (Boulder · Brock)

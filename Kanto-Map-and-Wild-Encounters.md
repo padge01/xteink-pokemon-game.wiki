@@ -1,5 +1,7 @@
 # Kanto Map & Wild Encounters
 
+<img src="images/03-kanto-town-map.png" alt="Kanto Town Map" width="280">
+
 Below is the full Kanto route order from Pallet Town to Indigo Plateau, plus Cerulean Cave after becoming Champion. Towns borrow wild spawns from the adjacent route.
 
 | Area | Walk Time | Wild Levels | Wild Pokémon |

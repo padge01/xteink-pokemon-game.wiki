@@ -1,5 +1,7 @@
 # Xteink Pokémon Game Wiki
 
+![Xteink Pokémon Game screenshots](images/banner.png)
+
 Reference for Xteink Pokémon Game (Xteink X3 & X4, built on CrossInk 2.1).
 
 - [[How to Play|How-to-Play]]

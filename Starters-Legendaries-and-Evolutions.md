@@ -1,5 +1,7 @@
 # Starters, Legendaries & Evolutions
 
+<img src="images/07-pokedex-card.png" alt="Pokédex Card" width="260"> <img src="images/08-evolved.png" alt="Evolution" width="260">
+
 All 151 Gen 1 Pokémon can be obtained solo without trading.
 
 ## Pokémon Yellow Starter Gifts
